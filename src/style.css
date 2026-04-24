@@ -1,0 +1,51 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: black;
+  font-family: system-ui, sans-serif;
+}
+
+#video {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  transform: scaleX(-1);
+  z-index: 1;
+}
+
+#three {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+#hud {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(0,0,0,0.65);
+  color: white;
+}
+
+h1 { margin: 0 0 8px; font-size: 18px; }
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: 16px;
+  background: white;
+  color: black;
+}
+
+p { margin: 8px 0 0; font-size: 13px; }

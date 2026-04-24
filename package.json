@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "latest",
+    "three": "^0.184.0",
+    "vite": "latest"
+  }
+}
